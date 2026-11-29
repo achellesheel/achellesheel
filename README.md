@@ -30,6 +30,7 @@
 
 | Project | Stack | What it does | The Scar — What Broke → What I Did |
 |---|---|---|---|
+| [chat-app](https://github.com/achellesheel/chat-app) | **Node.js · Express 5 · Socket.IO · MongoDB (Mongoose) · JWT · EJS** | Real-time chat room with signup/login (bcrypt + JWT in an httpOnly cookie), a Socket.IO handshake that rejects unauthenticated sockets, and a role-based `/admin` dashboard listing users. | The chat silently refused to connect with **"No token provided"**: the socket middleware read `headers.cookies` instead of Node's `headers.cookie`, so the JWT was never found. Then **Send** did nothing (a leftover `username` variable threw before `emit`), `/admin` crashed on a missing `User` import, and login never actually compared the password hash. |
 | [url-shortner](https://github.com/achellesheel/url-shortner) | **Node.js · Express 5 · MongoDB (Mongoose) · EJS** | REST-style URL shortener: `POST /url` generates a unique short ID, `GET /url/:shortId` redirects, and every click is logged (timestamp + user-agent) for a per-link analytics page and a click-count dashboard. | The **Generate** button silently did nothing: a one-character typo (`<formb`) meant no form existed, and once fixed, the API returned `400` because Express only had `express.json()` and browsers send form-encoded bodies, so `req.body` was empty. Added `express.urlencoded()`. 12 bugs documented in all. [Full write-up →](https://achellesheel.github.io/url-shortner/) |
 
 <div align="center">
