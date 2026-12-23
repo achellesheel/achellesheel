@@ -4,6 +4,12 @@
 
 *"Some are born great, some hack their way into greatness — one retrieval eval at a time."*
 
+## 📚 The Restricted Section — GenAI Coursework
+
+| Topic | What it covers |
+|---|---|
+| [Python Essentials for GenAI](https://github.com/achellesheel/gen-ai-homework/tree/main/Python%20Essentials%20for%20GenAI) | 40 Python assignments across three levels — `easy`, `medium`, `hard` — from basics to API calls and a chatbot with history. |
+
 ## 🐍 The Chamber of Secrets
 
 *Something is slithering through the walls of the contribution graph...*
@@ -67,12 +73,6 @@
 | [real-estate-investment-advisor](https://github.com/achellesheel/real-estate-investment-advisor) | Real estate investment analysis tool — ROI calculation, market comparison, risk assessment | — |
 | [brand-visibility-project](https://github.com/achellesheel/brand-visibility-project) | Brand visibility analysis using NLP — sentiment analysis, media monitoring, competitive intelligence | — |
 | [brickview2.0](https://github.com/achellesheel/brickview2.0) | Property analytics dashboard — SQLite backend, data visualization | — |
-
-## 📚 The Restricted Section — GenAI Coursework
-
-| Topic | What it covers |
-|---|---|
-| [Python Essentials for GenAI](https://github.com/achellesheel/gen-ai-homework/tree/main/Python%20Essentials%20for%20GenAI) | 40 Python assignments across three levels — `easy`, `medium`, `hard` — from basics to API calls and a chatbot with history. |
 
 ## ✍️ The Daily Prophet — Articles
 
